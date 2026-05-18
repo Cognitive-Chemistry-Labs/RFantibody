@@ -338,9 +338,9 @@ def rf2(
     hotspot_show_prop: float,
     extra: tuple
 ):
-    """Run RF2 antibody structure prediction.
+    """Run RF2 structure prediction (TCR-MHC weights by default in CogniChem fork).
 
-    Predicts/refines antibody structures using RoseTTAFold2.
+    Predicts structures using RoseTTAFold2. Antibody RF2_ab.pt is not supported in this fork.
     Input can be a single PDB, a directory of PDBs, a Quiver file, or a JSON file.
 
     \b

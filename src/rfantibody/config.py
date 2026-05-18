@@ -76,7 +76,8 @@ class PathConfig:
         weights = {
             'rfdiffusion': 'RFdiffusion_Ab.pt',
             'proteinmpnn': 'ProteinMPNN_v48_noise_0.2.pt',
-            'rf2': 'RF2_ab.pt'
+            # TCR-MHC only (Zenodo CC-BY-4.0). Antibody RF2_ab.pt excluded (NC license).
+            'rf2': 'RFab_noframework-nosidechains-5-10-23_trainingparamsadded.pt',
         }
 
         if model not in weights:

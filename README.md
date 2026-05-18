@@ -1,4 +1,9 @@
 # RFantibody
+
+> **Cognitive-Chemistry-Labs fork** — PyRosetta scoring scripts and non-commercial `RF2_ab.pt`
+> are removed. See [docs/COGNICHEM_COMPLIANCE.md](docs/COGNICHEM_COMPLIANCE.md). Upstream:
+> [RosettaCommons/RFantibody](https://github.com/RosettaCommons/RFantibody).
+
 ### Structure-Based _de novo_ Antibody Design
 
 ![](https://github.com/RosettaCommons/RFantibody/blob/main/github_image.png)

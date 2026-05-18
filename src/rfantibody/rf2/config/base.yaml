@@ -15,7 +15,8 @@ inference:
   cautious: True
 
 model:
-  model_weights: /home/weights/RF2_ab.pt
+  # TCR checkpoint only (CC-BY-4.0). Override with model.model_weights= for custom paths.
+  model_weights: /home/weights/RFab_noframework-nosidechains-5-10-23_trainingparamsadded.pt
 
 model_param:
   new_pbind: True
